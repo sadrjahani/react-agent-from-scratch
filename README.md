@@ -1,13 +1,30 @@
 # ReAct Agent From Scratch
 
+[![Python 3.13+](https://img.shields.io/badge/Python-3.13%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
+[![Ruff](https://img.shields.io/badge/Lint-Ruff-6145D4?logo=ruff&logoColor=white)](#testing-and-validation)
+[![Pytest](https://img.shields.io/badge/Testing-Pytest-0A9EDC?logo=pytest&logoColor=white)](#testing-and-validation)
+[![Ollama](https://img.shields.io/badge/Local%20LLM-Ollama-343B46?logo=ollama&logoColor=white)](#configuration)
+[![OpenAI](https://img.shields.io/badge/API-OpenAI-412991)](#configuration)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 A compact **ReAct (Reason + Act) agent implemented in Python**, without an agent framework. A language model can select a tool, receive its output as an observation, and continue until it returns a final answer or reaches the configured iteration limit.
 
 The implementation separates prompt construction, response parsing, model access, tool execution, and orchestration into focused modules. This keeps the control flow explicit and provides clear boundaries for testing and extension.
 
 > **Current status:** The core implementation, CLI, and deterministic test suite are in place. Latest reported local validation: **81 passed, 1 skipped**; Ruff: **All checks passed**. These results describe the reported local environment, not a guarantee across platforms. A small manually run model-evaluation set (E01–E10) provides capability-focused observations; it is not a statistically representative benchmark.
 
+## Related Project
+
+This repository is the first of two implementations of the same agent.
+
+- **Part 1 — ReAct Agent From Scratch** (this repository) implements the agent loop, action parser and tool execution in Python.
+- **Part 2 — [LangChain Agent Rebuild](https://github.com/sadrjahani/langchain-agent-rebuild)** uses structured tool calls, conversation memory and call IDs to trace each tool request and response.
+
+[Compare the architectures and benchmark results](https://github.com/sadrjahani/langchain-agent-rebuild/blob/main/docs/comparison.md)
+
 ## Contents
 
+- [Related Project](#related-project)
 - [Project overview](#project-overview)
 - [Engineering highlights](#engineering-highlights)
 - [How it works](#how-it-works)
