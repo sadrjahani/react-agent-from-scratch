@@ -13,8 +13,18 @@ The implementation separates prompt construction, response parsing, model access
 
 > **Current status:** The core implementation, CLI, and deterministic test suite are in place. Latest reported local validation: **81 passed, 1 skipped**; Ruff: **All checks passed**. These results describe the reported local environment, not a guarantee across platforms. A small manually run model-evaluation set (E01–E10) provides capability-focused observations; it is not a statistically representative benchmark.
 
+## Related Project
+
+This repository is the first of two implementations of the same agent.
+
+- **Part 1 — ReAct Agent From Scratch** (this repository) implements the agent loop, action parser and tool execution in Python.
+- **Part 2 — [LangChain Agent Rebuild](https://github.com/sadrjahani/langchain-agent-rebuild)** uses structured tool calls, conversation memory and call IDs to trace each tool request and response.
+
+[Compare the architectures and benchmark results](https://github.com/sadrjahani/langchain-agent-rebuild/blob/main/docs/comparison.md)
+
 ## Contents
 
+- [Related Project](#related-project)
 - [Project overview](#project-overview)
 - [Engineering highlights](#engineering-highlights)
 - [How it works](#how-it-works)
