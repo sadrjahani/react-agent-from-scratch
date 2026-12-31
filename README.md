@@ -1,5 +1,12 @@
 # ReAct Agent From Scratch
 
+[![Python 3.13+](https://img.shields.io/badge/Python-3.13%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
+[![Ruff](https://img.shields.io/badge/Lint-Ruff-6145D4?logo=ruff&logoColor=white)](#testing-and-validation)
+[![Pytest](https://img.shields.io/badge/Testing-Pytest-0A9EDC?logo=pytest&logoColor=white)](#testing-and-validation)
+[![Ollama](https://img.shields.io/badge/Local%20LLM-Ollama-343B46?logo=ollama&logoColor=white)](#configuration)
+[![OpenAI](https://img.shields.io/badge/API-OpenAI-412991)](#configuration)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 A compact **ReAct (Reason + Act) agent implemented in Python**, without an agent framework. A language model can select a tool, receive its output as an observation, and continue until it returns a final answer or reaches the configured iteration limit.
 
 The implementation separates prompt construction, response parsing, model access, tool execution, and orchestration into focused modules. This keeps the control flow explicit and provides clear boundaries for testing and extension.
@@ -296,3 +303,17 @@ Potential future improvements:
 ## License
 
 Distributed under the [MIT License](LICENSE).
+
+## Related Project
+
+This project is the first part of an AI agent engineering series.
+
+- **Part 1 — ReAct Agent From Scratch (this repository)**  
+  A custom Python implementation of the ReAct loop,
+  action parsing and tool execution.
+
+- **Part 2 — [LangChain Agent Rebuild](https://github.com/sadrjahani/langchain-agent-rebuild)**  
+  A framework-based reconstruction with conversation memory,
+  structured tool calling, execution tracing and automated testing.
+
+[View the architecture and benchmark comparison](https://github.com/sadrjahani/langchain-agent-rebuild/blob/main/docs/comparison.md)
